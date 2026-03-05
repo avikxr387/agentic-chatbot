@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.agri/
+agri/
+
+# Vector database
+vector_db/
+
+# Streamlit cache
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Kaggle / Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (optional)
+data/*.pdf
+data/*.docx
+data/*.csv
